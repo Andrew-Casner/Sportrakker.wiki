@@ -3,7 +3,7 @@
 [node]: ./Node.js
 [npm]: ./Node-Packet-Manager
 [restful]: https://en.wikipedia.org/wiki/Representational_state_transfer
-[schema]: ./MongoDB#Schemas
+[schema]: ./MongoDB#schemas
 [routes]: ./Express.js#creating-api-routes
 
 # Back End Development  
