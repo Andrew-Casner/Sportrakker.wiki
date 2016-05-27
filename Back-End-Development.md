@@ -8,12 +8,11 @@
 
 # Back End Development  
 ## Tools
-### MongoDB
-[MongoDB][mongodb] is a NOSQL database that hold all of our information in documents.
-### Node.js
-[Node.js][node] is a back-end framework that allows us to set up our server and use all of the useful features of [npm][npm] to construct a powerful back-end. This links our server to our api routes to our database. 
-### Express.js
-[Express.js][express] is a back-end routing system that works with [Node.js][node] and allows us to read/write information in our database using a [RESTful][restful] design scheme. [Express.js][express] Also allows us to handle user login and permissions.
++ [MongoBD][mongodb]
++ [Node.js][node]
++ [Express.js][express]  
+
+
 ## Structure
 The server folder holds all of the back-end data that runs the api routs, the database, and all other back-end needs.
 + server
@@ -52,3 +51,7 @@ The routes folder holds all of the route files for the api. [Express.js][express
 The config folder contains all of the files necessary to build deploy are run the database.
 ### node_modules
 The node_modules folder contains all of the npm packets. You will never have to edit this file.
+## Run Server
+1. Run `npm install`
+2. Run `npm start`
+3. Go to local host port 8080 to view project
