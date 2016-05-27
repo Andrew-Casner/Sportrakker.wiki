@@ -1,5 +1,5 @@
 [about]: ./home
-[cont]: ./../blob/develop/README.md
+[cont]: ./Contribution
 [fedev]: ./Front-End-Development
 [bedev]: ./Back-End-Development
 [tools]: ./Tools
