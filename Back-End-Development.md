@@ -5,6 +5,7 @@
 [restful]: https://en.wikipedia.org/wiki/Representational_state_transfer
 [schema]: ./MongoDB#schemas
 [routes]: ./Express.js#creating-api-routes
+[orgjs]: ./Organization-Schema
 
 # Back End Development  
 ## Tools
@@ -30,7 +31,8 @@ The app folder holds most of the javascript code that runs the back-end.
 #### models
 The models folder holds all of the schema files for the database. [MongoDB][mongodb] uses sachemas to define the json object it will store in the database. Each model file should have the same name as the routes file it is associated to. Learn [how to create a new schema file here][schema].  
 ##### Current Schemas  
-+ player.js  
++ player.js
++ [organization.js][orgjs]
 
 
 #### routes
@@ -40,11 +42,7 @@ The routes folder holds all of the route files for the api. [Express.js][express
   + /player
     + post
     + get
-  + /player/:player_id
-    + post
-    + put
-      + firstName
-    + save
+ 
 
 
 ### config
