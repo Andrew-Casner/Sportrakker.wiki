@@ -38,11 +38,14 @@ The models folder holds all of the schema files for the database. [MongoDB][mong
 #### routes
 The routes folder holds all of the route files for the api. [Express.js][express] uses a [RESTful][restful] design scheme to define routes to allow communication to the database. Each schema needs to have a routes file with the same name. Each routes file needs to provide only the gets and sets that are required at the time. If you do not need to write to a specific variable in that schema there is no need to define a route that does this. If a route is needed then you can go in and create a route for your needs. Learn [how to create a new route file here][routes].
 ##### Current Routes
-+ [player.js](./../blob/develop/app/routes/player.js)
-  + /player
++ [player.js](./../blob/develop/server/app/routes/player.js)
+  + api/player
     + post
     + get
- 
++ [organization.js](./../blob/develop/server/app/routes/organization.js)
+  + api/organization
+    + post
+    + get 
 
 
 ### config
