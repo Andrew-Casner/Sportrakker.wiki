@@ -8,6 +8,7 @@
 [orgjs]: ./Organization-Schema
 [teamjs]: ./Team-Schema
 [staffjs]: ./Staff-Schema
+[athletejs]: ./Athlete-Schema
 
 # Back End Development  
 ## Tools
@@ -37,6 +38,7 @@ The models folder holds all of the schema files for the database. [MongoDB][mong
 + [organization.js][orgjs]
 + [team.js][teamjs]
 + [staff.js][staffjs]
++ [athlete.js][athletejs]
 
 
 #### routes
@@ -56,6 +58,10 @@ The routes folder holds all of the route files for the api. [Express.js][express
     + get
 + [staff.js](./../blob/develop/server/app/routes/staff.js)
   + api/staff
+    + post
+    + get
++ [athlete.js](./../blob/server/app/routes/athlete.js)
+  + api/athlete
     + post
     + get
 
