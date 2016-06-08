@@ -1,6 +1,6 @@
 # Team Schema
 ## Overview
-A team is the second highest level of organization under and organization. All organizations can have multipul teams, but each team can only have one organization. Organization is the parent and teams are the children. Teams are divided by sex. If a school has a multi gender sport such as swimming, track, and basketball for example, they will have a boys and a girls team for each. Teams contain the team results, athletes, and staff. 
+A team is the second highest level of organization under and organization. All organizations can have multiple teams, but each team can only have one organization. Organization is the parent and teams are the children. Teams are divided by sex. If a school has a multi gender sport such as swimming, track, and basketball for example, they will have a boys and a girls team for each. Teams contain the team results, athletes, and staff. 
 ## Data
 ### Basic Info
 ```javascript
