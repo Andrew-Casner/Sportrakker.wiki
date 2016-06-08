@@ -7,6 +7,7 @@
 [routes]: ./Express.js#creating-api-routes
 [orgjs]: ./Organization-Schema
 [teamjs]: ./Team-Schema
+[staffjs]: ./Staff-Schema
 
 # Back End Development  
 ## Tools
@@ -35,6 +36,7 @@ The models folder holds all of the schema files for the database. [MongoDB][mong
 + player.js
 + [organization.js][orgjs]
 + [team.js][teamjs]
++ [staff.js][staffjs]
 
 
 #### routes
@@ -49,6 +51,13 @@ The routes folder holds all of the route files for the api. [Express.js][express
     + post
     + get 
 + [team.js](./../blob/develop/server/app/routes/team.js)
+  + api/team
+    + post
+    + get
++ [staff.js](./../blob/develop/server/app/routes/staff.js)
+  + api/staff
+    + post
+    + get
 
 ### config
 The config folder contains all of the files necessary to build deploy are run the database.
