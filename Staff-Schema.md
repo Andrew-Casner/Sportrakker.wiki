@@ -20,5 +20,5 @@ sex: Number  // 0 = female 1 = male
 ```
 ### Position
 ```javascript
-positions: [String]  // The staffs first name
+positions: [String]  // Ids of all the positions the staff works
 ```
