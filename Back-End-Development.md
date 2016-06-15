@@ -20,13 +20,13 @@
 ## Structure
 The server folder holds all of the back-end data that runs the api routs, the database, and all other back-end needs.
 + server
-  + [app](./../blob/server/develop/app/)
-    + [models](./../blob/server/develop/app/models)
-    + [routes](./../blob/server/develop/app/routes)
-  + [config](./../blob/server/develop/config/)
-  + [node_modules](./../blob/server/develop/node_modules/)
-  + [package.json](./../blob/server/develop/package.json)
-  + [server.js](./../blob/server/develop/server.js)
+  + [app](./../blob/develop/server/app/)
+    + [models](./../blob/develop/server/app/models)
+    + [routes](./../blob/develop/server/app/routes)
+  + [config](./../blob/develop/server/config/)
+  + [node_modules](./../blob/develop/server/node_modules/)
+  + [package.json](./../blob/develop/server/package.json)
+  + [server.js](./../blob/develop/server/server.js)
 
 
 ### app
