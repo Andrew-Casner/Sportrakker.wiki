@@ -1,6 +1,6 @@
 # Athlete Schema
 ## Overview
-An Athlete is a child of a team that competes in evens and game. All basic info is stored here, results will be stored elsewhere. 
+An Athlete is a child of a team that competes in events and game. All basic info is stored here, results will be stored elsewhere. 
 ## Data
 ### Basic Info
 ```javascript
@@ -31,4 +31,8 @@ weight: Number  // The athletes weight in pounds
 ### Results
 ```javascript
 results: [String]  // The athletes results by id value
+```
+### Results
+```javascript
+teams: [String]  // The teams by id the athlete belongs to
 ```
